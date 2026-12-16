@@ -2,21 +2,33 @@
   <img src="https://user-images.githubusercontent.com/75352438/133910287-f2dc0bf3-0889-4f65-b46e-b7e700d20d62.gif" />
 </p>
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Nishant</h1>
-<h3 align="center">Senior Android developer from India</h3>
-   🙋‍♂️ About Me
+<h3 align="center">Senior Android Developer from India · Kotlin · Jetpack Compose</h3>
 
-- 🔭 I’m currently working in **[Globallogic](https://www.globallogic.com/)**
+🙋‍♂️ About Me
 
-- 🌱 I have worked for renowned client Expedia, Inc. and Ford Motor Company. Skilled in Android XML, debugging and optimizing Android apps and also skilled in latest Jetpack Compose and Graphql technologies**
+- 💼 Senior Software Engineer (Android) at **Hitachi Digital** (formerly GlobalLogic), building consumer Android apps for nearly 5 years
 
-- 👯 I’m looking to collaborate on **OpenSource Projects**
-- 📄 My experiences [Resume](https://drive.google.com/file/d/10x4e9OuMw6T93uw5AyIk5jj2UZg1mkC1/view?usp=sharing)
+- ✈️ Sole Android developer on Expedia Group's **Hotwire** app (1M+ downloads), then migrated it onto Expedia's shared multi-brand Android codebase as one of 2 Android engineers
 
-- 👨‍💻 All of my projects are available at **[My Portfolio](https://goofy-bell-c54a39.netlify.app)**
+- 🚗 Built the **Ford Credit** app (100K+ downloads) from scratch as one of 4 Android engineers
+
+- 🛠 Kotlin · Jetpack Compose · MVVM · Clean Architecture · Hilt · Coroutines/Flow · Apollo GraphQL · Retrofit · Room
+
+- 👨‍💻 Earlier projects are at **[My Portfolio](https://goofy-bell-c54a39.netlify.app)**
+
+- 📍 Noida, India · Open to relocation and remote work
 
 - 📫 How to reach me **nc1101997@gmail.com**
 
 - ⚡ Fun fact **I play games.**
+
+📱 Apps I've worked on
+
+- ✈️ **[Hotwire: Hotel & Flight Deals](https://play.google.com/store/apps/details?id=com.hotwire.hotels)**: Expedia Group travel app, 1M+ downloads
+- 🚗 **[Ford Credit](https://play.google.com/store/apps/details?id=com.ford.credit)**: auto finance and lease app, 100K+ downloads, 4.4★
+- 🛵 **[FIDOO](https://play.google.com/store/apps/details?id=com.fidoo.user)**: food and package delivery app, 10K+ downloads
+
+🧪 My projects: [Saveo_Assesment](https://github.com/im-reprisal/Saveo_Assesment) (Kotlin) · [FT-AND-03](https://github.com/im-reprisal/FT-AND-03) (Java) · [Portfolio](https://goofy-bell-c54a39.netlify.app)
 
 
 🚀 Languages and Tools:
@@ -31,14 +43,10 @@
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
 <br/>
 <br/>
-
-<a href="https://github.com/im-reprisal/github-readme-activity-graph"><img alt="Nishant Rishab's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=im-reprisal&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
-<br/>
-<br/>
 Connect with me:
 <p align="left">
 <a href="https://twitter.com/nishant_rishab" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nishant_rishab" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/nishant-rishab-9b22351bb/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nishant-rishab" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/nishant-rishabh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nishant-rishabh" height="30" width="40" /></a>
 <a href="https://instagram.com/thenishantech" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="thenishantech" height="30" width="40" /></a>
 </p>
 
@@ -48,4 +56,3 @@ Connect with me:
     <img src="https://komarev.com/ghpvc/?username=im-reprisal">
 </a>
 <a href="https://github.com/im-reprisal?tab=followers"><img src="https://img.shields.io/github/followers/im-reprisal?label=Followers&style=social" alt="GitHub Badge"></a>
-
