@@ -46,7 +46,7 @@
 Connect with me:
 <p align="left">
 <a href="https://twitter.com/nishant_rishab" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nishant_rishab" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/nishant-rishabh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nishant-rishabh" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/nishant-rishab/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nishant-rishab" height="30" width="40" /></a>
 <a href="https://instagram.com/thenishantech" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="thenishantech" height="30" width="40" /></a>
 </p>
 
