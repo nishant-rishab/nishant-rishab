@@ -28,7 +28,7 @@
 - 🚗 **[Ford Credit](https://play.google.com/store/apps/details?id=com.ford.credit)**: auto finance and lease app, 100K+ downloads, 4.4★
 - 🛵 **[FIDOO](https://play.google.com/store/apps/details?id=com.fidoo.user)**: food and package delivery app, 10K+ downloads
 
-🧪 My projects: [Saveo_Assesment](https://github.com/im-reprisal/Saveo_Assesment) (Kotlin) · [FT-AND-03](https://github.com/im-reprisal/FT-AND-03) (Java) · [Portfolio](https://goofy-bell-c54a39.netlify.app)
+🧪 My projects: [Saveo_Assesment](https://github.com/nishant-rishab/Saveo_Assesment) (Kotlin) · [FT-AND-03](https://github.com/nishant-rishab/FT-AND-03) (Java) · [Portfolio](https://goofy-bell-c54a39.netlify.app)
 
 
 🚀 Languages and Tools:
@@ -37,8 +37,8 @@
 📊 My Github Stats
 
   <br/>
-    <a href="https://github.com/im-reprisal/github-readme-stats"><img alt="Nishant Rishab's Github Stats" src="https://github-readme-stats.vercel.app/api?username=im-reprisal&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/im-reprisal/github-readme-stats"><img alt="Nishant Rishab's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=im-reprisal&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
+    <a href="https://github.com/nishant-rishab/github-readme-stats"><img alt="Nishant Rishab's Github Stats" src="https://github-readme-stats.vercel.app/api?username=nishant-rishab&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
+  <a href="https://github.com/nishant-rishab/github-readme-stats"><img alt="Nishant Rishab's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishant-rishab&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
   <br/>
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
 <br/>
@@ -52,7 +52,7 @@ Connect with me:
 
 ❤ Views and Followers
 
-<a href="https://github.com/im-reprisal/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=im-reprisal">
+<a href="https://github.com/nishant-rishab/github-profile-views-counter">
+    <img src="https://komarev.com/ghpvc/?username=nishant-rishab">
 </a>
-<a href="https://github.com/im-reprisal?tab=followers"><img src="https://img.shields.io/github/followers/im-reprisal?label=Followers&style=social" alt="GitHub Badge"></a>
+<a href="https://github.com/nishant-rishab?tab=followers"><img src="https://img.shields.io/github/followers/nishant-rishab?label=Followers&style=social" alt="GitHub Badge"></a>
