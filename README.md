@@ -18,7 +18,7 @@
 
 - 📍 Noida, India · Open to relocation and remote work
 
-- 📫 How to reach me **nc1101997@gmail.com**
+- 📫 How to reach me **nishant.rishab.dev@gmail.com**
 
 - ⚡ Fun fact **I play games.**
 
